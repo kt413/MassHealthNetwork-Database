@@ -4,6 +4,9 @@ A relational database for a healthcare management system, designed and implement
 
 CareLedger models how patients, providers, organizations, encounters, and clinical records connect across a Massachusetts health network.
 
+## 📁 Project Portfolio
+[View the full project portfolio](https://harpereskey.github.io/masshealth-database/)
+
 ## Team
 
 | Name | GitHub |
